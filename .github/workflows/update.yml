@@ -1,0 +1,50 @@
+name: Update tracker
+on:
+  workflow_dispatch:        # the "Run workflow" button
+  schedule:
+    - cron: "43 10 * * 1-5"  # weekdays, early morning ET (release-due alerts)
+    - cron: "23 16 * * 1-5"  # weekdays, after the 8:30 and 10:00 ET releases
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+concurrency:
+  group: tracker
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Pull FRED data and calculate
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+        run: python3 tracker.py
+      - name: Save history
+        run: |
+          cp index.html site/index.html
+          git config user.name "tracker-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site
+          git diff --cached --quiet || git commit -m "Data update $(date -u +%F)"
+          git push
+      - name: Send alert
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f alert.md ] || exit 0
+          kind="Releases due"
+          grep -qE '^\*\*(New data|Revisions)' alert.md && kind="New investment data"
+          title="$kind: $(TZ=America/New_York date +%F)"
+          [ -n "$(gh issue list --state all --search "in:title \"$title\"" --json number --jq '.[0].number')" ] && exit 0
+          printf '\n@%s\n' "$GITHUB_REPOSITORY_OWNER" >> alert.md
+          gh issue create --title "$title" --body-file alert.md
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v5
