@@ -1,0 +1,217 @@
+date,series_id,label,sector,measure,value_usd_billions,mom_pct,qoq_pct,saar_pct,yoy_pct
+2020-01-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,806.913,,,,
+2020-01-01,A782RX1Q020SBEA,Real government gross investment,Government,real,766.352,,,,
+2020-01-01,GCE,Government consumption + investment,Government,nominal,3942.036,,,,
+2020-01-01,GCEC1,Real government consumption + investment,Government,real,3694.317,,,,
+2020-01-01,PNFI,Private nonresidential investment,Business,nominal,2965.479,,,,
+2020-01-01,PNFIC1,Real private nonresidential investment,Business,real,2918.067,,,,
+2020-01-01,PRFI,Private residential investment,Residential,nominal,877.327,,,,
+2020-01-01,PRFIC1,Real private residential investment,Residential,real,793.939,,,,
+2020-04-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,815.612,,1.08,4.39,
+2020-04-01,A782RX1Q020SBEA,Real government gross investment,Government,real,774.704,,1.09,4.43,
+2020-04-01,GCE,Government consumption + investment,Government,nominal,4021.699,,2.02,8.33,
+2020-04-01,GCEC1,Real government consumption + investment,Government,real,3773.803,,2.15,8.88,
+2020-04-01,PNFI,Private nonresidential investment,Business,nominal,2736.487,,-7.72,-27.48,
+2020-04-01,PNFIC1,Real private nonresidential investment,Business,real,2681.079,,-8.12,-28.73,
+2020-04-01,PRFI,Private residential investment,Residential,nominal,816.792,,-6.9,-24.87,
+2020-04-01,PRFIC1,Real private residential investment,Residential,real,738.889,,-6.93,-24.97,
+2020-07-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,819.403,,0.46,1.85,
+2020-07-01,A782RX1Q020SBEA,Real government gross investment,Government,real,774.067,,-0.08,-0.32,
+2020-07-01,GCE,Government consumption + investment,Government,nominal,4001.844,,-0.49,-1.95,
+2020-07-01,GCEC1,Real government consumption + investment,Government,real,3709.59,,-1.7,-6.63,
+2020-07-01,PNFI,Private nonresidential investment,Business,nominal,2852.508,,4.24,18.07,
+2020-07-01,PNFIC1,Real private nonresidential investment,Business,real,2796.634,,4.31,18.39,
+2020-07-01,PRFI,Private residential investment,Residential,nominal,950.812,,16.41,83.64,
+2020-07-01,PRFIC1,Real private residential investment,Residential,real,840.325,,13.73,67.3,
+2020-10-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,834.021,,1.78,7.31,
+2020-10-01,A782RX1Q020SBEA,Real government gross investment,Government,real,783.525,,1.22,4.97,
+2020-10-01,GCE,Government consumption + investment,Government,nominal,4030.804,,0.72,2.91,
+2020-10-01,GCEC1,Real government consumption + investment,Government,real,3713.073,,0.09,0.36,
+2020-10-01,PNFI,Private nonresidential investment,Business,nominal,2938.775,,3.02,12.64,
+2020-10-01,PNFIC1,Real private nonresidential investment,Business,real,2875.442,,2.82,11.77,
+2020-10-01,PRFI,Private residential investment,Residential,nominal,1037.253,,9.09,41.62,
+2020-10-01,PRFIC1,Real private residential investment,Residential,real,899.614,,7.06,31.37,
+2021-01-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,824.329,,-1.16,-4.56,2.16
+2021-01-01,A782RX1Q020SBEA,Real government gross investment,Government,real,767.951,,-1.99,-7.73,0.21
+2021-01-01,GCE,Government consumption + investment,Government,nominal,4164.535,,3.32,13.96,5.64
+2021-01-01,GCEC1,Real government consumption + investment,Government,real,3769.147,,1.51,6.18,2.03
+2021-01-01,PNFI,Private nonresidential investment,Business,nominal,3006.014,,2.29,9.48,1.37
+2021-01-01,PNFIC1,Real private nonresidential investment,Business,real,2943.184,,2.36,9.78,0.86
+2021-01-01,PRFI,Private residential investment,Residential,nominal,1085.433,,4.64,19.89,23.72
+2021-01-01,PRFIC1,Real private residential investment,Residential,real,914.285,,1.63,6.68,15.16
+2021-04-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,826.005,,0.2,0.8,1.27
+2021-04-01,A782RX1Q020SBEA,Real government gross investment,Government,real,757.225,,-1.4,-5.48,-2.26
+2021-04-01,GCE,Government consumption + investment,Government,nominal,4194.49,,0.72,2.91,4.3
+2021-04-01,GCEC1,Real government consumption + investment,Government,real,3735.301,,-0.9,-3.55,-1.02
+2021-04-01,PNFI,Private nonresidential investment,Business,nominal,3079.63,,2.45,10.17,12.54
+2021-04-01,PNFIC1,Real private nonresidential investment,Business,real,3012.48,,2.35,9.74,12.36
+2021-04-01,PRFI,Private residential investment,Residential,nominal,1112.422,,2.49,10.34,36.19
+2021-04-01,PRFIC1,Real private residential investment,Residential,real,902.933,,-1.24,-4.87,22.2
+2021-07-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,832.379,,0.77,3.12,1.58
+2021-07-01,A782RX1Q020SBEA,Real government gross investment,Government,real,751.148,,-0.8,-3.16,-2.96
+2021-07-01,GCE,Government consumption + investment,Government,nominal,4235.581,,0.98,3.98,5.84
+2021-07-01,GCEC1,Real government consumption + investment,Government,real,3703.352,,-0.86,-3.4,-0.17
+2021-07-01,PNFI,Private nonresidential investment,Business,nominal,3095.642,,0.52,2.1,8.52
+2021-07-01,PNFIC1,Real private nonresidential investment,Business,real,2999.648,,-0.43,-1.71,7.26
+2021-07-01,PRFI,Private residential investment,Residential,nominal,1147.365,,3.14,13.16,20.67
+2021-07-01,PRFIC1,Real private residential investment,Residential,real,899.664,,-0.36,-1.43,7.06
+2021-10-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,846.658,,1.72,7.06,1.52
+2021-10-01,A782RX1Q020SBEA,Real government gross investment,Government,real,747.22,,-0.52,-2.06,-4.63
+2021-10-01,GCE,Government consumption + investment,Government,nominal,4299.582,,1.51,6.18,6.67
+2021-10-01,GCEC1,Real government consumption + investment,Government,real,3697.343,,-0.16,-0.64,-0.42
+2021-10-01,PNFI,Private nonresidential investment,Business,nominal,3174.406,,2.54,10.55,8.02
+2021-10-01,PNFIC1,Real private nonresidential investment,Business,real,3025.423,,0.86,3.48,5.22
+2021-10-01,PRFI,Private residential investment,Residential,nominal,1187.625,,3.51,14.8,14.5
+2021-10-01,PRFIC1,Real private residential investment,Residential,real,904.703,,0.56,2.26,0.57
+2022-01-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,867.397,,2.45,10.17,5.22
+2022-01-01,A782RX1Q020SBEA,Real government gross investment,Government,real,747.979,,0.1,0.4,-2.6
+2022-01-01,GCE,Government consumption + investment,Government,nominal,4338.78,,0.91,3.69,4.18
+2022-01-01,GCEC1,Real government consumption + investment,Government,real,3661.093,,-0.98,-3.86,-2.87
+2022-01-01,PNFI,Private nonresidential investment,Business,nominal,3314.05,,4.4,18.8,10.25
+2022-01-01,PNFIC1,Real private nonresidential investment,Business,real,3109.127,,2.77,11.55,5.64
+2022-01-01,PRFI,Private residential investment,Residential,nominal,1219.34,,2.67,11.12,12.34
+2022-01-01,PRFIC1,Real private residential investment,Residential,real,891.853,,-1.42,-5.56,-2.45
+2022-04-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,888.036,,2.38,9.87,7.51
+2022-04-01,A782RX1Q020SBEA,Real government gross investment,Government,real,746.82,,-0.15,-0.6,-1.37
+2022-04-01,GCE,Government consumption + investment,Government,nominal,4444.324,,2.43,10.08,5.96
+2022-04-01,GCEC1,Real government consumption + investment,Government,real,3649.432,,-0.32,-1.27,-2.3
+2022-04-01,PNFI,Private nonresidential investment,Business,nominal,3435.651,,3.67,15.51,11.56
+2022-04-01,PNFIC1,Real private nonresidential investment,Business,real,3159.964,,1.64,6.72,4.9
+2022-04-01,PRFI,Private residential investment,Residential,nominal,1222.746,,0.28,1.12,9.92
+2022-04-01,PRFIC1,Real private residential investment,Residential,real,864.232,,-3.1,-11.84,-4.29
+2022-07-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,899.28,,1.27,5.18,8.04
+2022-07-01,A782RX1Q020SBEA,Real government gross investment,Government,real,743.364,,-0.46,-1.83,-1.04
+2022-07-01,GCE,Government consumption + investment,Government,nominal,4488.161,,0.99,4.02,5.96
+2022-07-01,GCEC1,Real government consumption + investment,Government,real,3665.558,,0.44,1.77,-1.02
+2022-07-01,PNFI,Private nonresidential investment,Business,nominal,3547.887,,3.27,13.74,14.61
+2022-07-01,PNFIC1,Real private nonresidential investment,Business,real,3210.761,,1.61,6.6,7.04
+2022-07-01,PRFI,Private residential investment,Residential,nominal,1164.277,,-4.78,-17.79,1.47
+2022-07-01,PRFIC1,Real private residential investment,Residential,real,808.743,,-6.42,-23.31,-10.11
+2022-10-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,921.098,,2.43,10.08,8.79
+2022-10-01,A782RX1Q020SBEA,Real government gross investment,Government,real,754.924,,1.56,6.39,1.03
+2022-10-01,GCE,Government consumption + investment,Government,nominal,4582.368,,2.1,8.67,6.58
+2022-10-01,GCEC1,Real government consumption + investment,Government,real,3707.349,,1.14,4.64,0.27
+2022-10-01,PNFI,Private nonresidential investment,Business,nominal,3645.358,,2.75,11.46,14.84
+2022-10-01,PNFIC1,Real private nonresidential investment,Business,real,3272.791,,1.93,7.95,8.18
+2022-10-01,PRFI,Private residential investment,Residential,nominal,1106.488,,-4.96,-18.41,-6.83
+2022-10-01,PRFIC1,Real private residential investment,Residential,real,759.317,,-6.11,-22.29,-16.07
+2023-01-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,942.105,,2.28,9.44,8.61
+2023-01-01,A782RX1Q020SBEA,Real government gross investment,Government,real,765.705,,1.43,5.84,2.37
+2023-01-01,GCE,Government consumption + investment,Government,nominal,4666.312,,1.83,7.52,7.55
+2023-01-01,GCEC1,Real government consumption + investment,Government,real,3760.641,,1.44,5.89,2.72
+2023-01-01,PNFI,Private nonresidential investment,Business,nominal,3771.562,,3.46,14.58,13.81
+2023-01-01,PNFIC1,Real private nonresidential investment,Business,real,3346.365,,2.25,9.31,7.63
+2023-01-01,PRFI,Private residential investment,Residential,nominal,1080.214,,-2.37,-9.15,-11.41
+2023-01-01,PRFIC1,Real private residential investment,Residential,real,748.426,,-1.43,-5.6,-16.08
+2023-04-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,969.647,,2.92,12.2,9.19
+2023-04-01,A782RX1Q020SBEA,Real government gross investment,Government,real,787.324,,2.82,11.77,5.42
+2023-04-01,GCE,Government consumption + investment,Government,nominal,4717.766,,1.1,4.47,6.15
+2023-04-01,GCEC1,Real government consumption + investment,Government,real,3806.373,,1.22,4.97,4.3
+2023-04-01,PNFI,Private nonresidential investment,Business,nominal,3868.43,,2.57,10.68,12.6
+2023-04-01,PNFIC1,Real private nonresidential investment,Business,real,3432.347,,2.57,10.68,8.62
+2023-04-01,PRFI,Private residential investment,Residential,nominal,1084.911,,0.43,1.73,-11.27
+2023-04-01,PRFIC1,Real private residential investment,Residential,real,754.099,,0.76,3.07,-12.74
+2023-07-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,984.668,,1.55,6.35,9.5
+2023-07-01,A782RX1Q020SBEA,Real government gross investment,Government,real,798.067,,1.36,5.55,7.36
+2023-07-01,GCE,Government consumption + investment,Government,nominal,4844.057,,2.68,11.16,7.93
+2023-07-01,GCEC1,Real government consumption + investment,Government,real,3862.721,,1.48,6.05,5.38
+2023-07-01,PNFI,Private nonresidential investment,Business,nominal,3889.994,,0.56,2.26,9.64
+2023-07-01,PNFIC1,Real private nonresidential investment,Business,real,3449.742,,0.51,2.06,7.44
+2023-07-01,PRFI,Private residential investment,Residential,nominal,1129.992,,4.16,17.71,-2.94
+2023-07-01,PRFIC1,Real private residential investment,Residential,real,774.688,,2.73,11.38,-4.21
+2023-10-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,1015.596,,3.14,13.16,10.26
+2023-10-01,A782RX1Q020SBEA,Real government gross investment,Government,real,820.069,,2.76,11.51,8.63
+2023-10-01,GCE,Government consumption + investment,Government,nominal,4930.82,,1.79,7.35,7.6
+2023-10-01,GCEC1,Real government consumption + investment,Government,real,3911.658,,1.27,5.18,5.51
+2023-10-01,PNFI,Private nonresidential investment,Business,nominal,3968.98,,2.03,8.37,8.88
+2023-10-01,PNFIC1,Real private nonresidential investment,Business,real,3500.212,,1.46,5.97,6.95
+2023-10-01,PRFI,Private residential investment,Residential,nominal,1145.077,,1.33,5.43,3.49
+2023-10-01,PRFIC1,Real private residential investment,Residential,real,776.505,,0.23,0.92,2.26
+2024-01-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,1023.516,,0.78,3.16,8.64
+2024-01-01,A782RX1Q020SBEA,Real government gross investment,Government,real,823.621,,0.43,1.73,7.56
+2024-01-01,GCE,Government consumption + investment,Government,nominal,5018.689,,1.78,7.31,7.55
+2024-01-01,GCEC1,Real government consumption + investment,Government,real,3945.399,,0.86,3.48,4.91
+2024-01-01,PNFI,Private nonresidential investment,Business,nominal,4010.791,,1.05,4.27,6.34
+2024-01-01,PNFIC1,Real private nonresidential investment,Business,real,3525.231,,0.71,2.87,5.35
+2024-01-01,PRFI,Private residential investment,Residential,nominal,1175.941,,2.7,11.25,8.86
+2024-01-01,PRFIC1,Real private residential investment,Residential,real,795.122,,2.4,9.95,6.24
+2024-04-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,1035.718,,1.19,4.85,6.81
+2024-04-01,A782RX1Q020SBEA,Real government gross investment,Government,real,829.838,,0.75,3.03,5.4
+2024-04-01,GCE,Government consumption + investment,Government,nominal,5092.97,,1.48,6.05,7.95
+2024-04-01,GCEC1,Real government consumption + investment,Government,real,3980.898,,0.9,3.65,4.59
+2024-04-01,PNFI,Private nonresidential investment,Business,nominal,4061.788,,1.27,5.18,5.0
+2024-04-01,PNFIC1,Real private nonresidential investment,Business,real,3547.536,,0.63,2.54,3.36
+2024-04-01,PRFI,Private residential investment,Residential,nominal,1177.711,,0.15,0.6,8.55
+2024-04-01,PRFIC1,Real private residential investment,Residential,real,789.399,,-0.72,-2.85,4.68
+2024-07-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,1057.408,,2.09,8.63,7.39
+2024-07-01,A782RX1Q020SBEA,Real government gross investment,Government,real,841.866,,1.45,5.93,5.49
+2024-07-01,GCE,Government consumption + investment,Government,nominal,5178.896,,1.69,6.93,6.91
+2024-07-01,GCEC1,Real government consumption + investment,Government,real,4031.499,,1.27,5.18,4.37
+2024-07-01,PNFI,Private nonresidential investment,Business,nominal,4143.523,,2.01,8.29,6.52
+2024-07-01,PNFIC1,Real private nonresidential investment,Business,real,3599.331,,1.46,5.97,4.34
+2024-07-01,PRFI,Private residential investment,Residential,nominal,1176.306,,-0.12,-0.48,4.1
+2024-07-01,PRFIC1,Real private residential investment,Residential,real,780.408,,-1.14,-4.48,0.74
+2024-10-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,1067.234,,0.93,3.77,5.08
+2024-10-01,A782RX1Q020SBEA,Real government gross investment,Government,real,846.037,,0.5,2.02,3.17
+2024-10-01,GCE,Government consumption + investment,Government,nominal,5244.957,,1.28,5.22,6.37
+2024-10-01,GCEC1,Real government consumption + investment,Government,real,4066.83,,0.88,3.57,3.97
+2024-10-01,PNFI,Private nonresidential investment,Business,nominal,4149.189,,0.14,0.56,4.54
+2024-10-01,PNFIC1,Real private nonresidential investment,Business,real,3593.431,,-0.16,-0.64,2.66
+2024-10-01,PRFI,Private residential investment,Residential,nominal,1191.757,,1.31,5.34,4.08
+2024-10-01,PRFIC1,Real private residential investment,Residential,real,785.604,,0.67,2.71,1.17
+2025-01-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,1068.151,,0.09,0.36,4.36
+2025-01-01,A782RX1Q020SBEA,Real government gross investment,Government,real,842.715,,-0.39,-1.55,2.32
+2025-01-01,GCE,Government consumption + investment,Government,nominal,5274.19,,0.56,2.26,5.09
+2025-01-01,GCEC1,Real government consumption + investment,Government,real,4060.424,,-0.16,-0.64,2.92
+2025-01-01,PNFI,Private nonresidential investment,Business,nominal,4247.243,,2.36,9.78,5.9
+2025-01-01,PNFIC1,Real private nonresidential investment,Business,real,3686.231,,2.58,10.73,4.57
+2025-01-01,PRFI,Private residential investment,Residential,nominal,1196.077,,0.36,1.45,1.71
+2025-01-01,PRFIC1,Real private residential investment,Residential,real,780.226,,-0.68,-2.69,-1.87
+2025-04-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,1096.762,,2.68,11.16,5.89
+2025-04-01,A782RX1Q020SBEA,Real government gross investment,Government,real,863.998,,2.53,10.51,4.12
+2025-04-01,GCE,Government consumption + investment,Government,nominal,5332.951,,1.11,4.51,4.71
+2025-04-01,GCEC1,Real government consumption + investment,Government,real,4083.655,,0.57,2.3,2.58
+2025-04-01,PNFI,Private nonresidential investment,Business,nominal,4321.643,,1.75,7.19,6.4
+2025-04-01,PNFIC1,Real private nonresidential investment,Business,real,3754.415,,1.85,7.61,5.83
+2025-04-01,PRFI,Private residential investment,Residential,nominal,1188.97,,-0.59,-2.34,0.96
+2025-04-01,PRFIC1,Real private residential investment,Residential,real,771.63,,-1.1,-4.33,-2.25
+2025-07-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,1110.93,,1.29,5.26,5.06
+2025-07-01,A782RX1Q020SBEA,Real government gross investment,Government,real,867.595,,0.42,1.69,3.06
+2025-07-01,GCE,Government consumption + investment,Government,nominal,5404.135,,1.33,5.43,4.35
+2025-07-01,GCEC1,Real government consumption + investment,Government,real,4099.823,,0.4,1.61,1.69
+2025-07-01,PNFI,Private nonresidential investment,Business,nominal,4412.236,,2.1,8.67,6.49
+2025-07-01,PNFIC1,Real private nonresidential investment,Business,real,3789.751,,0.94,3.81,5.29
+2025-07-01,PRFI,Private residential investment,Residential,nominal,1179.507,,-0.8,-3.16,0.27
+2025-07-01,PRFIC1,Real private residential investment,Residential,real,759.14,,-1.62,-6.32,-2.73
+2025-10-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,1118.826,,0.71,2.87,4.83
+2025-10-01,A782RX1Q020SBEA,Real government gross investment,Government,real,863.507,,-0.47,-1.87,2.06
+2025-10-01,GCE,Government consumption + investment,Government,nominal,5409.276,,0.1,0.4,3.13
+2025-10-01,GCEC1,Real government consumption + investment,Government,real,4040.531,,-1.45,-5.68,-0.65
+2025-10-01,PNFI,Private nonresidential investment,Business,nominal,4482.556,,1.59,6.51,8.03
+2025-10-01,PNFIC1,Real private nonresidential investment,Business,real,3809.821,,0.53,2.14,6.02
+2025-10-01,PRFI,Private residential investment,Residential,nominal,1174.535,,-0.42,-1.67,-1.45
+2025-10-01,PRFIC1,Real private residential investment,Residential,real,755.737,,-0.45,-1.79,-3.8
+2026-01-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,1130.098,,1.01,4.1,5.8
+2026-01-01,A782RX1Q020SBEA,Real government gross investment,Government,real,864.75,,0.14,0.56,2.61
+2026-01-01,GCE,Government consumption + investment,Government,nominal,5483.833,,1.38,5.64,3.97
+2026-01-01,GCEC1,Real government consumption + investment,Government,real,4087.452,,1.16,4.72,0.67
+2026-01-01,PNFI,Private nonresidential investment,Business,nominal,4597.4,,2.56,10.64,8.24
+2026-01-01,PNFIC1,Real private nonresidential investment,Business,real,3900.923,,2.39,9.91,5.82
+2026-01-01,PRFI,Private residential investment,Residential,nominal,1165.811,,-0.74,-2.93,-2.53
+2026-01-01,PRFIC1,Real private residential investment,Residential,real,741.011,,-1.95,-7.57,-5.03
+2026-04-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,1144.428,,1.27,5.18,4.35
+2026-04-01,A782RX1Q020SBEA,Real government gross investment,Government,real,865.601,,0.1,0.4,0.19
+2026-04-01,GCE,Government consumption + investment,Government,nominal,5626.646,,2.6,10.81,5.51
+2026-04-01,GCEC1,Real government consumption + investment,Government,real,4086.608,,-0.02,-0.08,0.07
+2026-04-01,PNFI,Private nonresidential investment,Business,nominal,4737.171,,3.04,12.73,9.62
+2026-04-01,PNFIC1,Real private nonresidential investment,Business,real,3985.726,,2.17,8.97,6.16
+2026-04-01,PRFI,Private residential investment,Residential,nominal,1182.06,,1.39,5.68,-0.58
+2026-04-01,PRFIC1,Real private residential investment,Residential,real,746.154,,0.69,2.79,-3.3
+2026-07-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,1178.965,,3.02,12.64,6.12
+2026-07-01,A782RX1Q020SBEA,Real government gross investment,Government,real,881.838,,1.88,7.73,1.64
+2026-07-01,GCE,Government consumption + investment,Government,nominal,5768.32,,2.52,10.47,6.74
+2026-07-01,GCEC1,Real government consumption + investment,Government,real,4143.258,,1.39,5.68,1.06
+2026-07-01,PNFI,Private nonresidential investment,Business,nominal,4962.798,,4.76,20.44,12.48
+2026-07-01,PNFIC1,Real private nonresidential investment,Business,real,4137.0,,3.8,16.09,9.16
+2026-07-01,PRFI,Private residential investment,Residential,nominal,1173.635,,-0.71,-2.81,-0.5
+2026-07-01,PRFIC1,Real private residential investment,Residential,real,739.67,,-0.87,-3.43,-2.56

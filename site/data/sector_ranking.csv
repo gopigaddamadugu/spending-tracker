@@ -1,0 +1,26 @@
+owner,sector,date,value_usd_billions_saar,year_ago,yoy_pct,trend_3mo,series_id
+Private,Residential,2026-10-01,864.943,921.719,-6.16,Falling,PRRESCONS
+Private,Power,2026-10-01,174.115,153.088,13.74,Rising,PRPWRCONS
+Private,Manufacturing,2026-10-01,166.331,201.57,-17.48,Falling,PRMFGCONS
+Private,Office,2026-10-01,154.045,108.898,41.46,Rising,PROFCONS
+Public,Highway and Street,2026-10-01,148.37,142.743,3.94,Rising,PBHWYCONS
+Private,Commercial,2026-10-01,114.951,120.122,-4.3,Falling,PRCOMCONS
+Public,Educational,2026-10-01,113.313,114.874,-1.36,Mixed,PBEDUCONS
+Private,Health Care,2026-10-01,57.277,59.202,-3.25,Falling,PRHLTHCONS
+Public,Transportation,2026-10-01,54.264,53.331,1.75,Rising,PBTRANSCONS
+Public,Sewage and Waste Disposal,2026-10-01,52.664,53.315,-1.22,Mixed,PBSWGCONS
+Public,Water Supply,2026-10-01,36.724,36.473,0.69,Rising,PBWSCONS
+Private,Communication,2026-10-01,28.562,27.653,3.29,Rising,PRCMUCONS
+Public,Amusement and Recreation,2026-10-01,25.953,26.965,-3.75,Mixed,PBAMUSCONS
+Private,Educational,2026-10-01,24.681,27.055,-8.77,Falling,PREDUCONS
+Private,Lodging,2026-10-01,23.813,24.676,-3.5,Falling,PLODGCONS
+Private,Amusement and Recreation,2026-10-01,23.565,23.237,1.41,Rising,PRAMUSCONS
+Public,Public Safety,2026-10-01,21.765,22.595,-3.67,Falling,PBPSCONS
+Private,Transportation,2026-10-01,20.681,20.418,1.29,Mixed,PRTRANSCONS
+Public,Power,2026-10-01,20.283,19.618,3.39,Rising,PBPWRCONS
+Public,Health Care,2026-10-01,19.733,18.192,8.47,Rising,PBHLTHCONS
+Public,Office,2026-10-01,16.856,17.552,-3.97,Falling,PBOFCONS
+Public,Conservation and Development,2026-10-01,15.671,13.169,19.0,Rising,PBCADCONS
+Public,Residential,2026-10-01,12.715,13.09,-2.86,Falling,PBRESCONS
+Public,Commercial,2026-10-01,7.26,6.603,9.95,Rising,PBCOMCONS
+Private,Religious,2026-10-01,6.995,6.167,13.43,Rising,PRRELCONS
