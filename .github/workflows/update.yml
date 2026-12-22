@@ -19,6 +19,8 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}   # newest commit, not the one that queued the run
       - name: Pull FRED data and calculate
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
@@ -31,6 +33,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site
           git diff --cached --quiet || git commit -m "Data update $(date -u +%F)"
+          # if the repo changed during this run, put our data on top and keep the fresh copy
+          git pull --rebase -X theirs
           git push
       - name: Send alert
         env:
