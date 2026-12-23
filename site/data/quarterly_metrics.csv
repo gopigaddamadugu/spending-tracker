@@ -207,11 +207,11 @@ date,series_id,label,sector,measure,value_usd_billions,mom_pct,qoq_pct,saar_pct,
 2026-04-01,PNFIC1,Real private nonresidential investment,Business,real,3985.726,,2.17,8.97,6.16
 2026-04-01,PRFI,Private residential investment,Residential,nominal,1182.06,,1.39,5.68,-0.58
 2026-04-01,PRFIC1,Real private residential investment,Residential,real,746.154,,0.69,2.79,-3.3
-2026-07-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,1178.965,,3.02,12.64,6.12
-2026-07-01,A782RX1Q020SBEA,Real government gross investment,Government,real,881.838,,1.88,7.73,1.64
-2026-07-01,GCE,Government consumption + investment,Government,nominal,5768.32,,2.52,10.47,6.74
-2026-07-01,GCEC1,Real government consumption + investment,Government,real,4143.258,,1.39,5.68,1.06
-2026-07-01,PNFI,Private nonresidential investment,Business,nominal,4962.798,,4.76,20.44,12.48
-2026-07-01,PNFIC1,Real private nonresidential investment,Business,real,4137.0,,3.8,16.09,9.16
-2026-07-01,PRFI,Private residential investment,Residential,nominal,1173.635,,-0.71,-2.81,-0.5
-2026-07-01,PRFIC1,Real private residential investment,Residential,real,739.67,,-0.87,-3.43,-2.56
+2026-07-01,A782RC1Q027SBEA,Government gross investment,Government,nominal,1179.692,,3.08,12.9,6.19
+2026-07-01,A782RX1Q020SBEA,Real government gross investment,Government,real,881.616,,1.85,7.61,1.62
+2026-07-01,GCE,Government consumption + investment,Government,nominal,5770.82,,2.56,10.64,6.79
+2026-07-01,GCEC1,Real government consumption + investment,Government,real,4142.486,,1.37,5.59,1.04
+2026-07-01,PNFI,Private nonresidential investment,Business,nominal,4961.357,,4.73,20.31,12.45
+2026-07-01,PNFIC1,Real private nonresidential investment,Business,real,4131.168,,3.65,15.42,9.01
+2026-07-01,PRFI,Private residential investment,Residential,nominal,1171.478,,-0.9,-3.55,-0.68
+2026-07-01,PRFIC1,Real private residential investment,Residential,real,737.993,,-1.09,-4.29,-2.79

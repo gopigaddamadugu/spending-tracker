@@ -566,10 +566,13 @@ date,series_id,label,sector,measure,value_usd_billions,mom_pct,qoq_pct,saar_pct,
 2026-09-01,PRPWRCONS,Private power construction,Power,nominal,172.559,1.35,6.82,30.2,12.71
 2026-09-01,TLPBLCONS,Public construction,All,nominal,547.881,0.03,0.62,2.5,1.19
 2026-09-01,TLPRVCONS,Private construction,All,nominal,1631.808,-1.66,0.75,3.03,-4.26
-2026-10-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,97.834,0.63,1.68,6.89,8.23
-2026-10-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,86.727,0.62,3.52,14.84,11.45
-2026-10-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,89.477,1.22,3.54,14.93,14.79
+2026-10-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,97.735,0.52,1.64,6.72,8.12
+2026-10-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,86.646,0.52,3.49,14.71,11.35
+2026-10-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,89.396,1.13,3.51,14.8,14.69
 2026-10-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,166.331,-0.13,-1.6,-6.25,-17.48
 2026-10-01,PRPWRCONS,Private power construction,Power,nominal,174.115,0.9,5.72,24.92,13.74
 2026-10-01,TLPBLCONS,Public construction,All,nominal,550.256,0.43,0.56,2.26,1.4
 2026-10-01,TLPRVCONS,Private construction,All,nominal,1665.448,2.06,1.09,4.43,-1.95
+2026-11-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,96.963,-0.79,1.47,6.01,9.62
+2026-11-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,86.655,0.01,2.61,10.86,11.07
+2026-11-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,88.016,-1.54,2.36,9.78,11.95
