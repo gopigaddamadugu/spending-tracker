@@ -26,6 +26,10 @@ jobs:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
         run: python3 tracker.py
+      - name: Pull India data
+        continue-on-error: true    # India sources must never block the US update
+        timeout-minutes: 8
+        run: python3 india.py
       - name: Save history
         run: |
           cp index.html site/index.html
