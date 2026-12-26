@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Invest Tracker">
-<title>US Investment Tracker</title>
+<title>Investment Tracker</title>
 <style>
 :root{--bg:#f5f5f4;--card:#fff;--ink:#191919;--ink2:#666;--line:#e3e3e1;--s1:#257de0;--s2:#f47230;--s3:#00b894}
 @media (prefers-color-scheme:dark){:root{--bg:#0f0f0f;--card:#191919;--ink:#efefef;--ink2:#9c9c9c;--line:#2e2e2e;--s1:#338ced;--s2:#e76624;--s3:#00a888}}
@@ -36,7 +36,7 @@ footer{font-size:12px;color:var(--ink2);padding:8px 4px}
 </head>
 <body>
 <main>
-<h1>US Investment Tracker</h1>
+<h1>Investment Tracker</h1>
 <div class="sub" id="updated">Loading…</div>
 <div class="chips" id="views"></div>
 <div class="chips" id="sectors"></div>
@@ -135,16 +135,36 @@ function companies(){
   return ranking("Top company capital spenders",`Cash spent on property and equipment, worldwide, from SEC filings. Fiscal years nearest ${c.year}. ${esc(D.company_note||"")}`,
     c.rows.map(r=>({...r,name:r.company,tag:r.industry})),String(c.year),String(c.year-1));
 }
+let IN=null;
+const rs=v=>"₹"+(v/1e5).toFixed(2)+" lakh cr";   /* 1 lakh crore = 1 trillion rupees */
+function bars(title,note,rows){
+  const max=Math.max(1,...rows.flatMap(r=>[r.v,r.old||0]));
+  return el("section",{},`<h2>${title}</h2><div class="sub">${note}</div>`+rows.map(r=>`<div class="row"><div><span>${esc(r.label)}</span><b>${r.text} · ${pc(r.yoy)} YoY</b></div>
+    <div class="bar" style="width:${100*r.v/max}%"></div>${r.old==null?"":`<div class="bar old" style="width:${100*r.old/max}%"></div>`}</div>`).join(""));
+}
+function india(){
+  if(!IN)return [el("section",{},"No India data yet. Run the update workflow.")];
+  const out=[];
+  if(IN.notes.length)out.push(el("section",{},`<div class="sub">⚠️ ${IN.notes.map(esc).join("<br>")}</div>`));
+  if(IN.investment)out.push(bars("Fixed investment (GDP)","Real, at 2022-23 prices. Public and private combined. Fiscal year starts in April.",
+    IN.investment.slice(-8).reverse().map(r=>({label:r.period,v:r.real,text:rs(r.real),yoy:r.real_yoy}))));
+  if(IN.capex)out.push(bars("Central government capex","Total spent since April. Gray bar: same point a year earlier. Excludes state governments.",
+    [...IN.capex].reverse().map(r=>({label:"To "+r.period+" ("+r.budget_used+"% of budget)",v:r.ytd,old:r.prior,text:rs(r.ytd),yoy:r.yoy}))));
+  Object.entries(IN.production||{}).forEach(([name,rows])=>out.push(bars(name+" output","Production index (2022-23 = 100). Measures output, not spending.",
+    rows.slice(-6).reverse().map(r=>({label:r.period,v:r.index,text:r.index.toFixed(1),yoy:r.yoy})))));
+  return out;
+}
 function releases(){
   return [el("section",{},`<h2>Upcoming releases</h2><table><tr><th>Release</th><th>Date (ET)</th></tr>${D.releases.map(r=>`<tr><td>${r.name}</td><td>${new Date(r.date+"T12:00").toLocaleDateString("en-US",{month:"short",day:"numeric"})}<br><span class="sub">${r.time_et}</span></td></tr>`).join("")}</table>
   <p><a href="data/releases.ics">Add to calendar</a></p>
   <p class="sub">Spreadsheet files: <a href="data/monthly_metrics.csv">monthly</a> · <a href="data/quarterly_metrics.csv">quarterly</a> · <a href="data/release_dates.csv">releases</a></p>`)];
 }
 function render(){
-  chips($("views"),["Monthly","Quarterly","Sectors","Companies","Releases"],view,v=>{view=v;sector="All";order="Largest"});
+  chips($("views"),["Monthly","Quarterly","Sectors","Companies","India","Releases"],view,v=>{view=v;sector="All";order="Largest"});
   chips($("sectors"),SECTORS[view]||[],sector,v=>sector=v);
-  $("out").replaceChildren(...{Monthly:monthly,Quarterly:quarterly,Sectors:sectors,Companies:companies,Releases:releases}[view]());
+  $("out").replaceChildren(...{Monthly:monthly,Quarterly:quarterly,Sectors:sectors,Companies:companies,India:india,Releases:releases}[view]());
 }
+fetch("data/india.json?"+Date.now()).then(r=>r.ok?r.json():null).then(d=>{IN=d;if(D&&view==="India")render()}).catch(()=>{});
 fetch("data/data.json?"+Date.now()).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>{D=d;$("updated").textContent="Updated "+new Date(d.updated).toLocaleString();render()})
 .catch(e=>$("updated").textContent="Couldn't load data ("+e.message+"). Run the update workflow first.");
 </script>
