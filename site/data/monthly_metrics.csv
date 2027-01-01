@@ -1,172 +1,88 @@
 date,series_id,label,sector,measure,value_usd_billions,mom_pct,qoq_pct,saar_pct,yoy_pct
-2020-01-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,68.05,,,,
-2020-01-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,63.257,,,,
-2020-01-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,63.508,,,,
-2020-01-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,79.14,,,,
-2020-01-01,PRPWRCONS,Private power construction,Power,nominal,120.463,,,,
-2020-01-01,TLPBLCONS,Public construction,All,nominal,370.427,,,,
-2020-01-01,TLPRVCONS,Private construction,All,nominal,1120.743,,,,
-2020-02-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,69.21,1.7,,,
-2020-02-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,62.526,-1.16,,,
-2020-02-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,62.719,-1.24,,,
-2020-02-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,77.721,-1.79,,,
-2020-02-01,PRPWRCONS,Private power construction,Power,nominal,113.911,-5.44,,,
-2020-02-01,TLPBLCONS,Public construction,All,nominal,373.538,0.84,,,
-2020-02-01,TLPRVCONS,Private construction,All,nominal,1124.84,0.37,,,
-2020-03-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,70.188,1.41,,,
-2020-03-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,61.289,-1.98,,,
-2020-03-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,62.287,-0.69,,,
-2020-03-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,78.037,0.41,,,
-2020-03-01,PRPWRCONS,Private power construction,Power,nominal,112.751,-1.02,,,
-2020-03-01,TLPBLCONS,Public construction,All,nominal,373.182,-0.1,,,
-2020-03-01,TLPRVCONS,Private construction,All,nominal,1128.494,0.32,,,
-2020-04-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,59.412,-15.35,,,
-2020-04-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,56.162,-8.37,,,
-2020-04-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,56.51,-9.27,,,
-2020-04-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,73.748,-5.5,,,
-2020-04-01,PRPWRCONS,Private power construction,Power,nominal,110.244,-2.22,,,
-2020-04-01,TLPBLCONS,Public construction,All,nominal,369.979,-0.86,,,
-2020-04-01,TLPRVCONS,Private construction,All,nominal,1088.976,-3.5,,,
-2020-05-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,59.026,-0.65,,,
-2020-05-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,57.131,1.73,,,
-2020-05-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,57.57,1.88,,,
-2020-05-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,73.009,-1.0,,,
-2020-05-01,PRPWRCONS,Private power construction,Power,nominal,108.679,-1.42,,,
-2020-05-01,TLPBLCONS,Public construction,All,nominal,373.647,0.99,,,
-2020-05-01,TLPRVCONS,Private construction,All,nominal,1075.169,-1.27,,,
-2020-06-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,61.704,4.54,-13.16,-43.13,
-2020-06-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,59.187,3.6,-7.8,-27.74,
-2020-06-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,59.891,4.03,-7.71,-27.45,
-2020-06-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,74.577,2.15,-5.77,-21.16,
-2020-06-01,PRPWRCONS,Private power construction,Power,nominal,107.94,-0.68,-5.84,-21.39,
-2020-06-01,TLPBLCONS,Public construction,All,nominal,374.649,0.27,0.1,0.4,
-2020-06-01,TLPRVCONS,Private construction,All,nominal,1086.405,1.05,-3.66,-13.86,
-2020-07-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,63.101,2.26,-7.53,-26.89,
-2020-07-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,60.387,2.03,-1.82,-7.08,
-2020-07-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,61.194,2.18,-1.58,-6.17,
-2020-07-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,75.713,1.52,-2.7,-10.37,
-2020-07-01,PRPWRCONS,Private power construction,Power,nominal,107.888,-0.05,-3.68,-13.93,
-2020-07-01,TLPBLCONS,Public construction,All,nominal,369.446,-1.39,0.09,0.36,
-2020-07-01,TLPRVCONS,Private construction,All,nominal,1105.167,1.73,-2.26,-8.74,
-2020-08-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,65.457,3.73,0.87,3.53,
-2020-08-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,61.209,1.36,3.55,14.97,
-2020-08-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,62.016,1.34,3.82,16.18,
-2020-08-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,73.955,-2.32,-0.24,-0.96,
-2020-08-01,PRPWRCONS,Private power construction,Power,nominal,107.46,-0.4,-2.53,-9.74,
-2020-08-01,TLPBLCONS,Public construction,All,nominal,364.377,-1.37,-0.75,-2.97,
-2020-08-01,TLPRVCONS,Private construction,All,nominal,1125.651,1.85,0.75,3.03,
-2020-09-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,65.603,0.22,7.78,34.94,
-2020-09-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,61.763,0.91,6.31,27.73,
-2020-09-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,63.564,2.5,7.36,32.85,
-2020-09-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,72.99,-1.3,0.6,2.42,
-2020-09-01,PRPWRCONS,Private power construction,Power,nominal,108.213,0.7,-1.01,-3.98,
-2020-09-01,TLPBLCONS,Public construction,All,nominal,365.247,0.24,-1.72,-6.7,
-2020-09-01,TLPRVCONS,Private construction,All,nominal,1147.288,1.92,3.92,16.63,
-2020-10-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,68.387,4.24,8.49,38.53,
-2020-10-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,62.785,1.65,5.12,22.11,
-2020-10-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,64.014,0.71,6.12,26.82,
-2020-10-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,74.754,2.42,-0.72,-2.85,
-2020-10-01,PRPWRCONS,Private power construction,Power,nominal,110.053,1.7,0.38,1.53,
-2020-10-01,TLPBLCONS,Public construction,All,nominal,364.509,-0.2,-2.11,-8.18,
-2020-10-01,TLPRVCONS,Private construction,All,nominal,1173.773,2.31,5.51,23.93,
-2020-11-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,65.926,-3.6,5.07,21.88,
-2020-11-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,63.157,0.59,3.83,16.22,
-2020-11-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,64.376,0.57,4.84,20.81,
-2020-11-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,73.276,-1.98,-1.44,-5.64,
-2020-11-01,PRPWRCONS,Private power construction,Power,nominal,109.554,-0.45,1.4,5.72,
-2020-11-01,TLPBLCONS,Public construction,All,nominal,366.6,0.57,-1.09,-4.29,
-2020-11-01,TLPRVCONS,Private construction,All,nominal,1185.858,1.03,5.72,24.92,
-2020-12-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,69.43,5.32,4.94,21.27,
-2020-12-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,63.886,1.15,3.53,14.89,
-2020-12-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,65.513,1.77,3.82,16.18,
-2020-12-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,74.405,1.54,-0.1,-0.4,
-2020-12-01,PRPWRCONS,Private power construction,Power,nominal,110.282,0.66,1.96,8.07,
-2020-12-01,TLPBLCONS,Public construction,All,nominal,370.523,1.07,0.23,0.92,
-2020-12-01,TLPRVCONS,Private construction,All,nominal,1206.982,1.78,5.58,24.26,
-2021-01-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,70.624,1.72,3.28,13.78,3.78
-2021-01-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,64.872,1.54,3.32,13.96,2.55
-2021-01-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,67.186,2.55,3.95,16.76,5.79
-2021-01-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,76.095,2.27,0.94,3.81,-3.85
-2021-01-01,PRPWRCONS,Private power construction,Power,nominal,109.754,-0.48,1.19,4.85,-8.89
-2021-01-01,TLPBLCONS,Public construction,All,nominal,367.351,-0.86,0.95,3.85,-0.83
-2021-01-01,TLPRVCONS,Private construction,All,nominal,1231.346,2.02,5.15,22.25,9.87
-2021-02-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,68.44,-3.09,4.29,18.3,-1.11
-2021-02-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,64.488,-0.59,2.95,12.33,3.14
-2021-02-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,67.538,0.52,4.32,18.43,7.68
-2021-02-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,75.628,-0.61,2.31,9.57,-2.69
-2021-02-01,PRPWRCONS,Private power construction,Power,nominal,110.227,0.43,0.75,3.03,-3.23
-2021-02-01,TLPBLCONS,Public construction,All,nominal,358.03,-2.54,-0.04,-0.16,-4.15
-2021-02-01,TLPRVCONS,Private construction,All,nominal,1216.647,-1.19,4.22,17.98,8.16
-2021-03-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,70.869,3.55,3.04,12.73,0.97
-2021-03-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,65.833,2.09,2.83,11.81,7.41
-2021-03-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,68.846,1.94,4.99,21.5,10.53
-2021-03-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,77.623,2.64,3.11,13.03,-0.53
-2021-03-01,PRPWRCONS,Private power construction,Power,nominal,111.305,0.98,0.42,1.69,-1.28
-2021-03-01,TLPBLCONS,Public construction,All,nominal,361.722,1.03,-1.32,-5.18,-3.07
-2021-03-01,TLPRVCONS,Private construction,All,nominal,1248.125,2.59,3.63,15.33,10.6
-2021-04-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,74.039,4.47,3.58,15.11,24.62
-2021-04-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,66.229,0.6,2.42,10.04,17.92
-2021-04-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,70.459,2.34,4.96,21.37,24.68
-2021-04-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,76.36,-1.63,2.61,10.86,3.54
-2021-04-01,PRPWRCONS,Private power construction,Power,nominal,110.983,-0.29,0.89,3.61,0.67
-2021-04-01,TLPBLCONS,Public construction,All,nominal,358.511,-0.89,-2.37,-9.15,-3.1
-2021-04-01,TLPRVCONS,Private construction,All,nominal,1255.847,0.62,2.66,11.07,15.32
-2021-05-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,71.352,-3.63,3.72,15.73,20.88
-2021-05-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,66.488,0.39,2.74,11.42,16.38
-2021-05-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,68.635,-2.59,3.85,16.31,19.22
-2021-05-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,76.12,-0.31,1.76,7.23,4.26
-2021-05-01,PRPWRCONS,Private power construction,Power,nominal,111.558,0.52,1.08,4.39,2.65
-2021-05-01,TLPBLCONS,Public construction,All,nominal,359.738,0.34,-1.45,-5.68,-3.72
-2021-05-01,TLPRVCONS,Private construction,All,nominal,1266.819,0.87,3.17,13.3,17.83
-2021-06-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,72.976,2.28,4.02,17.08,18.27
-2021-06-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,67.051,0.85,2.34,9.69,13.29
-2021-06-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,70.341,2.49,2.88,12.03,17.45
-2021-06-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,78.853,3.59,0.87,3.53,5.73
-2021-06-01,PRPWRCONS,Private power construction,Power,nominal,113.7,1.92,1.5,6.14,5.34
-2021-06-01,TLPBLCONS,Public construction,All,nominal,355.376,-1.21,-1.24,-4.87,-5.14
-2021-06-01,TLPRVCONS,Private construction,All,nominal,1284.899,1.43,3.02,12.64,18.27
-2021-07-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,73.221,0.34,1.97,8.12,16.04
-2021-07-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,67.572,0.78,2.32,9.61,11.9
-2021-07-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,70.638,0.42,1.34,5.47,15.43
-2021-07-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,80.354,1.9,2.49,10.34,6.13
-2021-07-01,PRPWRCONS,Private power construction,Power,nominal,113.113,-0.52,1.76,7.23,4.84
-2021-07-01,TLPBLCONS,Public construction,All,nominal,357.001,0.46,-0.57,-2.26,-3.37
-2021-07-01,TLPRVCONS,Private construction,All,nominal,1304.523,1.53,3.65,15.42,18.04
-2021-08-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,71.851,-1.87,0.83,3.36,9.77
-2021-08-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,67.774,0.3,1.94,7.99,10.73
-2021-08-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,71.394,1.07,2.13,8.8,15.12
-2021-08-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,80.969,0.77,4.38,18.71,9.48
-2021-08-01,PRPWRCONS,Private power construction,Power,nominal,111.509,-1.42,1.34,5.47,3.77
-2021-08-01,TLPBLCONS,Public construction,All,nominal,358.087,0.3,-0.88,-3.47,-1.73
-2021-08-01,TLPRVCONS,Private construction,All,nominal,1307.326,0.21,3.34,14.04,16.14
-2021-09-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,74.302,3.41,0.46,1.85,13.26
-2021-09-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,68.74,1.43,2.16,8.92,11.3
-2021-09-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,71.387,-0.01,1.9,7.82,12.31
-2021-09-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,82.572,1.98,5.43,23.55,13.13
-2021-09-01,PRPWRCONS,Private power construction,Power,nominal,110.756,-0.68,-0.26,-1.04,2.35
-2021-09-01,TLPBLCONS,Public construction,All,nominal,352.464,-1.57,-0.57,-2.26,-3.5
-2021-09-01,TLPRVCONS,Private construction,All,nominal,1321.069,1.05,3.29,13.82,15.15
-2021-10-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,72.998,-1.75,0.74,2.99,6.74
-2021-10-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,68.299,-0.64,1.84,7.57,8.78
-2021-10-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,72.2,1.14,2.56,10.64,12.79
-2021-10-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,86.806,5.13,6.38,28.07,16.12
-2021-10-01,PRPWRCONS,Private power construction,Power,nominal,109.707,-0.95,-1.89,-7.35,-0.31
-2021-10-01,TLPBLCONS,Public construction,All,nominal,351.024,-0.41,-0.98,-3.86,-3.7
-2021-10-01,TLPRVCONS,Private construction,All,nominal,1337.723,1.26,2.85,11.9,13.97
-2021-11-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,73.753,1.03,1.38,5.64,11.87
-2021-11-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,69.16,1.26,1.88,7.73,9.5
-2021-11-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,72.662,0.64,1.83,7.52,12.87
-2021-11-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,93.089,7.24,9.28,42.61,27.04
-2021-11-01,PRPWRCONS,Private power construction,Power,nominal,108.735,-0.89,-2.7,-10.37,-0.75
-2021-11-01,TLPBLCONS,Public construction,All,nominal,358.308,2.08,-0.81,-3.2,-2.26
-2021-11-01,TLPRVCONS,Private construction,All,nominal,1373.561,2.68,3.48,14.66,15.83
-2021-12-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,75.185,1.94,1.17,4.76,8.29
-2021-12-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,70.578,2.05,1.94,7.99,10.47
-2021-12-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,73.257,0.82,2.2,9.09,11.82
-2021-12-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,94.158,1.15,12.37,59.44,26.55
-2021-12-01,PRPWRCONS,Private power construction,Power,nominal,105.565,-2.92,-3.39,-12.89,-4.28
-2021-12-01,TLPBLCONS,Public construction,All,nominal,358.718,0.11,0.05,0.2,-3.19
-2021-12-01,TLPRVCONS,Private construction,All,nominal,1403.633,2.19,4.63,19.85,16.29
+2021-01-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,70.624,,,,
+2021-01-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,64.872,,,,
+2021-01-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,67.186,,,,
+2021-01-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,76.095,,,,
+2021-01-01,PRPWRCONS,Private power construction,Power,nominal,109.754,,,,
+2021-01-01,TLPBLCONS,Public construction,All,nominal,367.351,,,,
+2021-01-01,TLPRVCONS,Private construction,All,nominal,1231.346,,,,
+2021-02-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,68.44,-3.09,,,
+2021-02-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,64.488,-0.59,,,
+2021-02-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,67.538,0.52,,,
+2021-02-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,75.628,-0.61,,,
+2021-02-01,PRPWRCONS,Private power construction,Power,nominal,110.227,0.43,,,
+2021-02-01,TLPBLCONS,Public construction,All,nominal,358.03,-2.54,,,
+2021-02-01,TLPRVCONS,Private construction,All,nominal,1216.647,-1.19,,,
+2021-03-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,70.869,3.55,,,
+2021-03-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,65.833,2.09,,,
+2021-03-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,68.846,1.94,,,
+2021-03-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,77.623,2.64,,,
+2021-03-01,PRPWRCONS,Private power construction,Power,nominal,111.305,0.98,,,
+2021-03-01,TLPBLCONS,Public construction,All,nominal,361.722,1.03,,,
+2021-03-01,TLPRVCONS,Private construction,All,nominal,1248.125,2.59,,,
+2021-04-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,74.039,4.47,,,
+2021-04-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,66.229,0.6,,,
+2021-04-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,70.459,2.34,,,
+2021-04-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,76.36,-1.63,,,
+2021-04-01,PRPWRCONS,Private power construction,Power,nominal,110.983,-0.29,,,
+2021-04-01,TLPBLCONS,Public construction,All,nominal,358.511,-0.89,,,
+2021-04-01,TLPRVCONS,Private construction,All,nominal,1255.847,0.62,,,
+2021-05-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,71.352,-3.63,,,
+2021-05-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,66.488,0.39,,,
+2021-05-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,68.635,-2.59,,,
+2021-05-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,76.12,-0.31,,,
+2021-05-01,PRPWRCONS,Private power construction,Power,nominal,111.558,0.52,,,
+2021-05-01,TLPBLCONS,Public construction,All,nominal,359.738,0.34,,,
+2021-05-01,TLPRVCONS,Private construction,All,nominal,1266.819,0.87,,,
+2021-06-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,72.976,2.28,4.02,17.08,
+2021-06-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,67.051,0.85,2.34,9.69,
+2021-06-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,70.341,2.49,2.88,12.03,
+2021-06-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,78.853,3.59,0.87,3.53,
+2021-06-01,PRPWRCONS,Private power construction,Power,nominal,113.7,1.92,1.5,6.14,
+2021-06-01,TLPBLCONS,Public construction,All,nominal,355.376,-1.21,-1.24,-4.87,
+2021-06-01,TLPRVCONS,Private construction,All,nominal,1284.899,1.43,3.02,12.64,
+2021-07-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,73.221,0.34,1.97,8.12,
+2021-07-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,67.572,0.78,2.32,9.61,
+2021-07-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,70.638,0.42,1.34,5.47,
+2021-07-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,80.354,1.9,2.49,10.34,
+2021-07-01,PRPWRCONS,Private power construction,Power,nominal,113.113,-0.52,1.76,7.23,
+2021-07-01,TLPBLCONS,Public construction,All,nominal,357.001,0.46,-0.57,-2.26,
+2021-07-01,TLPRVCONS,Private construction,All,nominal,1304.523,1.53,3.65,15.42,
+2021-08-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,71.851,-1.87,0.83,3.36,
+2021-08-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,67.774,0.3,1.94,7.99,
+2021-08-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,71.394,1.07,2.13,8.8,
+2021-08-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,80.969,0.77,4.38,18.71,
+2021-08-01,PRPWRCONS,Private power construction,Power,nominal,111.509,-1.42,1.34,5.47,
+2021-08-01,TLPBLCONS,Public construction,All,nominal,358.087,0.3,-0.88,-3.47,
+2021-08-01,TLPRVCONS,Private construction,All,nominal,1307.326,0.21,3.34,14.04,
+2021-09-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,74.302,3.41,0.46,1.85,
+2021-09-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,68.74,1.43,2.16,8.92,
+2021-09-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,71.387,-0.01,1.9,7.82,
+2021-09-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,82.572,1.98,5.43,23.55,
+2021-09-01,PRPWRCONS,Private power construction,Power,nominal,110.756,-0.68,-0.26,-1.04,
+2021-09-01,TLPBLCONS,Public construction,All,nominal,352.464,-1.57,-0.57,-2.26,
+2021-09-01,TLPRVCONS,Private construction,All,nominal,1321.069,1.05,3.29,13.82,
+2021-10-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,72.998,-1.75,0.74,2.99,
+2021-10-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,68.299,-0.64,1.84,7.57,
+2021-10-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,72.2,1.14,2.56,10.64,
+2021-10-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,86.806,5.13,6.38,28.07,
+2021-10-01,PRPWRCONS,Private power construction,Power,nominal,109.707,-0.95,-1.89,-7.35,
+2021-10-01,TLPBLCONS,Public construction,All,nominal,351.024,-0.41,-0.98,-3.86,
+2021-10-01,TLPRVCONS,Private construction,All,nominal,1337.723,1.26,2.85,11.9,
+2021-11-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,73.753,1.03,1.38,5.64,
+2021-11-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,69.16,1.26,1.88,7.73,
+2021-11-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,72.662,0.64,1.83,7.52,
+2021-11-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,93.089,7.24,9.28,42.61,
+2021-11-01,PRPWRCONS,Private power construction,Power,nominal,108.735,-0.89,-2.7,-10.37,
+2021-11-01,TLPBLCONS,Public construction,All,nominal,358.308,2.08,-0.81,-3.2,
+2021-11-01,TLPRVCONS,Private construction,All,nominal,1373.561,2.68,3.48,14.66,
+2021-12-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,75.185,1.94,1.17,4.76,
+2021-12-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,70.578,2.05,1.94,7.99,
+2021-12-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,73.257,0.82,2.2,9.09,
+2021-12-01,PRMFGCONS,Private manufacturing construction,Manufacturing,nominal,94.158,1.15,12.37,59.44,
+2021-12-01,PRPWRCONS,Private power construction,Power,nominal,105.565,-2.92,-3.39,-12.89,
+2021-12-01,TLPBLCONS,Public construction,All,nominal,358.718,0.11,0.05,0.2,
+2021-12-01,TLPRVCONS,Private construction,All,nominal,1403.633,2.19,4.63,19.85,
 2022-01-01,ANDEVS,Capital goods shipments (incl. aircraft),Equipment,nominal,76.55,1.82,2.89,12.07,8.39
 2022-01-01,ANXAVS,Core capital goods shipments (ex-aircraft),Equipment,nominal,71.141,0.8,2.96,12.38,9.66
 2022-01-01,NEWORDER,Core capital goods orders (ex-aircraft),Equipment,nominal,75.242,2.71,2.87,11.98,11.99
